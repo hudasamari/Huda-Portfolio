@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background-color:powderblue;">
+
+    <marquee> Diploma in Information Management </marquee>
+    <hr>
+
+    <header class="site-header">
+
+    <div class="student-badge">
+        <span class="badge-class">JSI1105C</span>
+        <span class="badge-id">2024207742</span>
+    </div>
+
+    <div class="header-audio">
+        <audio controls>
+            <source src="SurasthanaFantasia.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+    
+    <div id="datetime" class="header-datetime">
+        <p id="date"></p>
+        <p id="clock"></p>
+    </div>
+
+    </header>
+
+    <script>
+function showDateTime() {
+    var today = new Date();
+
+    var date = today.toLocaleDateString('en-GB', {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric'
+    });
+
+    var time = today.toLocaleTimeString('en-MY', {
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: true
+    });
+
+    document.getElementById("date").innerHTML = date;
+    document.getElementById("clock").innerHTML = time;
+}
+
+     setInterval(showDateTime, 1000);
+     showDateTime();
+     </script>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="exp.html">Experience</a>
+        <a href="education.html">Education</a>
+        <a href="family.html">Family</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+
+<main>
+
+<section class="gallery-section">
+    <h2>Family, Friends &amp; Kitties</h2>
+
+    <div class="photo-clump">
+        <h3>Family &amp; Friends</h3>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="./beach1.jpeg" alt="Family">
+                <p>Beach Hangout (1)</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="./beach2.jpeg" alt="Family">
+                <p>Beach hangout (2)</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="./car.jpeg" alt="Family">
+                <p>Selfie with sisters (1)</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="./sisters.jpeg" alt="Family">
+                <p>Selfie with sisters (2)</p>
+            </div>
+
+            <div class="gallery-item">
+                <video controls>
+                <source src="famphotobooth.mp4" type="video/mp4">
+                Your browser does not support HTML video.
+                </video>
+                <p>Photobooth fun</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="photo-clump">
+        <h3>Kitties</h3>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="./cat1.jpeg" alt="Kitty 1">
+                <p>Sleepy Yoyo</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="./twocats.jpeg" alt="Kitty 3">
+                <p>Yaya and Jojo</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="./fatty2.jpeg" alt="Kitty 3">
+                <p>Jojo sleeping on clothes</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="./trash.jpeg" alt="Kitty 3">
+                <p>Yoyo and Yuyu playing with the trashcan</p>
+            </div>
+
+            <div class="gallery-item">
+                <video controls>
+                <source src="kittyies.mp4" type="video/mp4">
+                Your browser does not support HTML video.
+                </video>
+                <p>Cute kitties</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <section class="gallery-section">
+        <h2>Intern</h2>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="./counter.jpeg" alt="Hospital Pasir Gudang">
+                <p>Working at the Main Counter</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="./troubleshoot.jpeg" alt="ICT Department">
+                <p>Helping with technical support</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="./serverrack.jpeg" alt="Internship">
+                <p>Server Rack</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="./configurating1.jpeg" alt="Internship">
+                <p>Configurating Switch Ports (1)</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="./configurating2.jpeg" alt="Internship">
+                <p>Configurating Switch Ports (2)</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="./lastday.jpeg" alt="Internship">
+                <p>Last Day of Internship at HPG</p>
+            </div>
+
+        </div>
+
+    </section>
+</main>
+
+    <footer>
+        <p>IMD318 | INTRODUCTION TO WEB CONTENT MANAGEMENT AND DESIGN</p>
+    </footer>
+
+<a href="#" class="back-to-top" title="Back to top">↑</a>
+
+</body>
+</html>

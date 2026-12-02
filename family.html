@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background-color:powderblue;">
+
+    <marquee> Diploma in Information Management </marquee>
+    <hr>
+
+    <header class="site-header">
+
+    <div class="student-badge">
+        <span class="badge-class">JSI1105C</span>
+        <span class="badge-id">2024207742</span>
+    </div>
+
+    <div class="header-audio">
+        <audio controls>
+            <source src="SurasthanaFantasia.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+    
+    <div id="datetime" class="header-datetime">
+        <p id="date"></p>
+        <p id="clock"></p>
+    </div>
+
+    </header>
+
+    <script>
+function showDateTime() {
+    var today = new Date();
+
+    var date = today.toLocaleDateString('en-GB', {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric'
+    });
+
+    var time = today.toLocaleTimeString('en-MY', {
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: true
+    });
+
+    document.getElementById("date").innerHTML = date;
+    document.getElementById("clock").innerHTML = time;
+}
+
+     setInterval(showDateTime, 1000);
+     showDateTime();
+     </script>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="exp.html">Experience</a>
+        <a href="education.html">Education</a>
+        <a href="family.html">Family</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+
+    <main>
+  
+        <!-- Family Photo -->
+        <div class="family-intro">
+            <img src="./family.jpg" alt="My Family">
+
+            <h2>My Family</h2>
+
+            <p>
+                My family is an important part of my life. They have always been there to support, guide and encourage me throughout my journey. I am grateful for the love and memories we share. The picture above was taken on Raya Aidilfitri in 2026, along with our cats.
+            </p>
+        </div>
+
+        <!-- Family Information Tabs -->
+        <div class="family-tabs">
+
+            <div class="tab-buttons">
+                <button class="tab-button active" onclick="showTab('dad', this)">Dad</button>
+                <button class="tab-button" onclick="showTab('mom', this)">Mom</button>
+                <button class="tab-button" onclick="showTab('kakmaira', this)">Kak Maira</button>
+                <button class="tab-button" onclick="showTab('kakzirah', this)">Kak Zirah</button>
+                <button class="tab-button" onclick="showTab('shila', this)">Shila</button>
+                <button class="tab-button" onclick="showTab('hanis', this)">Hanis</button>
+            </div>
+
+            <div class="tab-content">
+
+                <div id="dad" class="tab-panel">
+                    <h3>Full Name: Samari Bin Rahim</h3>
+                    <h3>Birthday: 18 February 1970</h3>
+                    <p>
+                        The backbone of the family. <span class="highlight">Ayah</span> has given everything for the family and is still doing it. He taught me everthing I should know, and taught me from a young age how important education is. If he wasn't strict about my studies, I would probably be lagging behind my other peers...
+                    </p>
+                </div>
+
+                <div id="mom" class="tab-panel" hidden>
+                    <h3>Full Name: Norfadilah Binti Samari </h3>
+                    <h3>Birthday: 27 March 1973</h3>
+                    <p>
+                        <span class="highlight">Mama</span> is my favourite person in the whole world. Growing up, I didn't know how immensely lucky I was (still am) to have a mom like <span class="highlight">Mama</span>. She brought me into the world, bathed, clothed, and taught me how to grow up. I sincerely hope to one day pay bavk her love and make her (and dad) proud.
+                    </p>
+                </div>
+
+                <div id="kakmaira" class="tab-panel" hidden>
+                    <h3>Oldest Sister: Nurul Humairah Binti Samari</h3>
+                    <p>Birthday: 16 June 1998</p>
+                    <p>
+                        My oldest sister. I call her <span class="highlight">Kak Maira</span> but it comes out as <span class="highlight">Kak Mera</span>. She is outgoing, loves to hangout, and pays for my food when we go out to eat or order online. 
+                    </p>
+                </div>
+
+                <div id="kakzirah" class="tab-panel" hidden>
+                    <h3>Second Older Sister: Nurul Hazirah Binti Samari</h3>
+                    <p>Birthday: 31 August 2000</p>
+                    <p>
+                        I call her <span class="highlight">Kak Zirah</span>. She seems a bit <i>garang</i> at first, but she is a kind sister who can help me if I am lost.
+                    </p>
+                 </div>
+
+                <div id="shila" class="tab-panel" hidden>
+                    <h3>Third Older Sister: Nurul Hashilah Binti Samari</h3>
+                    <p>Birthday: 14 February 2004</p>
+                    <p>
+                        Even though she is two years older than me, I only call her <span class="highlight">Shila</span>. It's not to be rude; but rather just a habit I had eve since I could remember. No party is offended regarding this. She is my closest older sister, currently almost finishing her Degree studies.
+                    </p>
+                </div>
+
+                <div id="hanis" class="tab-panel" hidden>
+                    <h3>Little Sister: Nurul Hanis Binti Samari</h3>
+                    <p>Birthday: 6 July 2015</p>
+                    <p>
+                        The youngest in the family, <span class="highlight">Hanis</span>, is the sister I am most close to. She is an outgoing and a fun kid. Her favourite hobbies are playing Roblox, and she always asks me to play together.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>IMD318 | INTRODUCTION TO WEB CONTENT MANAGEMENT AND DESIGN</p>
+    </footer>
+
+    <script>
+        function showTab(tabName, button) {
+
+            let panels = document.getElementsByClassName("tab-panel");
+
+            for (let i = 0; i < panels.length; i++) {
+                panels[i].hidden = true;
+            }
+
+            let buttons = document.getElementsByClassName("tab-button");
+
+            for (let i = 0; i < buttons.length; i++) {
+                buttons[i].classList.remove("active");
+            }
+
+            document.getElementById(tabName).hidden = false;
+
+            button.classList.add("active");
+        }
+    </script>
+
+<a href="#" class="back-to-top" title="Back to top">↑</a>
+
+</body>
+</html>

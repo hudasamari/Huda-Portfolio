@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background-color:powderblue;">
+
+    <marquee> Diploma in Information Management </marquee>
+    <hr>
+
+    <header class="site-header">
+
+    <div class="student-badge">
+        <span class="badge-class">JSI1105C</span>
+        <span class="badge-id">2024207742</span>
+    </div>
+
+    <div class="header-audio">
+        <audio controls>
+            <source src="SurasthanaFantasia.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+    
+    <div id="datetime" class="header-datetime">
+        <p id="date"></p>
+        <p id="clock"></p>
+    </div>
+
+    </header>
+
+    <script>
+function showDateTime() {
+    var today = new Date();
+
+    var date = today.toLocaleDateString('en-GB', {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric'
+    });
+
+    var time = today.toLocaleTimeString('en-MY', {
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: true
+    });
+
+    document.getElementById("date").innerHTML = date;
+    document.getElementById("clock").innerHTML = time;
+}
+
+     setInterval(showDateTime, 1000);
+     showDateTime();
+     </script>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="exp.html">Experience</a>
+        <a href="education.html">Education</a>
+        <a href="family.html">Family</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+
+    <main>
+
+        <section class="training-section">
+          <h2>Industrial Training</h2>
+            <a href="https://jknjohor.moh.gov.my/hpg/"><img src="./hpg.jpg" alt="HPG"></a>
+            <p>
+            I completed my industrial training at <a href="https://jknjohor.moh.gov.my/hpg/"> Hospital Pasir Gudang</a> for 8 weeks between July and September. During this period, I gained hands-on experience in various ICT work and learned how to apply my Diploma in Information Management knowledge in a real working environment.
+            </p>
+
+            <div class="skills-gained"> 
+        <hr>
+        <h3><u>Skills Gained</u></h3>
+        <ul>
+            <li>Hardware and software troubleshooting</li>
+            <li>Network maintenance and IT technical support</li>
+            <li>Teamwork and professional workplace communication</li>
+        </ul>
+            </div>
+        </section>
+
+        <section class="project-section">
+            <div class="project-text">
+               <h2>Group Project ENT300</h2>
+               <p>
+               For our ENT300 entrepreneurship course, my group and I developed a business project focused on selling chocojar with three flavours: Milk Chocolate, Matcha and White Chocolate. We originally also included Cappuccino flavour, but that didn't do well. My role in the team involved personally delivering the chocojars to customers, writing the marketing plan in the report, all which taught me teamwork, problem-solving, and how to pitch a business idea effectively.
+               </p>
+            <div class="marketing-plan">
+                <h3><u>Parts of Marketing Plan That I Developed</u></h3>
+                   <ol>
+                   <li>Product/Service Description</li>
+                   <li>Target Market</li>
+                   <li>Market Size</li>
+                   <li>Competitors Analysis</li>
+                   </ol>
+              </div>
+             </div>
+
+             <img src="./ent300.jpg" alt="Group Project ENT300">
+           </section>
+
+    </main>
+
+    <footer>
+        <p>IMD318 | INTRODUCTION TO WEB CONTENT MANAGEMENT AND DESIGN</p>
+    </footer>
+
+<a href="#" class="back-to-top" title="Back to top">↑</a>
+
+</body>
+</html>

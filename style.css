@@ -1,0 +1,817 @@
+/* Overall Website - Abyssal Cosmic Gradient (Deep Void Indigo to Nebula Violet) */
+body {
+    background: radial-gradient(circle at top left, #24194a 0%, #121536 45%, #0a0d24 100%);
+    background-attachment: fixed;
+    font-family: 'GenshinFont', sans-serif;
+    margin: 20px;
+    color: #d8e6ff;
+}
+
+@font-face {
+    font-family: 'GenshinFont';
+    src: url('./HYWenHei-85W.ttf') format('truetype');
+}
+
+h2 {
+    font-family: "Lucida Console", "Courier New", monospace;
+}
+
+h3 {
+    font-family: Verdana, Helvetica, sans-serif;
+}
+
+.highlight {
+    color: #87cefa; 
+}
+
+/* Marquee - Glacial Starlight Cyan */
+marquee {
+font-family: 'Courier New', monospace;
+font-size: 12px;
+font-weight: bold;
+color: #7ee8fa;
+padding: 5px;
+letter-spacing: 0.6px;
+}
+
+/* 1. Tighten header padding and alignment */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 20px; /* Slimmer top/bottom padding */
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    border-bottom: 1px solid #eaeaea;
+}
+
+/* 2. Kill default margins on all header paragraphs so they don't create gaps */
+.site-header p {
+    margin: 0;
+    line-height: 1.1;
+}
+
+/* 3. Compact the date/clock text */
+.header-datetime {
+    font-size: 0.8rem;
+    color: #555;
+    text-align: right;
+}
+
+/* 4. Compact the audio section and shrink the player height */
+.header-audio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px; /* Tiny gap between the "Now Playing" text and audio bar */
+}
+
+.header-audio small {
+    font-size: 0.7rem;
+    color: #a8b1f7;
+}
+
+.header-audio audio {
+    height: 26px; /* Makes the audio player sleek and thin instead of chunky */
+    outline: none;
+}
+
+/* 5. Keep the class & student number text logo clean and tight */
+.student-badge {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.badge-class {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #90cdfc;
+    font-weight: 600;
+}
+
+.badge-id {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #2f77ad;
+    letter-spacing: 0.5px;
+}
+
+/* Date and Time */
+#datetime {
+    text-align: right;
+    font-size: 13px;
+    font-weight: 600;
+    color: #a9b4f5;
+    padding: 2px 10px;
+    margin: 0;
+}
+
+#datetime p {
+    margin: 0;
+    line-height: 1.2;
+}
+
+/* Horizontal Line - Subtle Cosmic Rift */
+hr {
+    border: none;
+    border-top: 1px solid rgba(126, 232, 250, 0.25);
+}
+
+/* Header - Crystalline Indigo & Abyssal Violet */
+header {
+    background: linear-gradient(135deg, #271b54 0%, #192b5e 50%, #183d6b 100%);
+    color: #e6f4ff;
+    text-align: center;
+    padding: 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(126, 232, 250, 0.4);
+    box-shadow: 0 6px 25px rgba(10, 12, 36, 0.6), inset 0 0 18px rgba(157, 123, 255, 0.15);
+}
+
+/* Navigation Bar */
+nav {
+    text-align: center;
+    padding: 15px 10px;
+}
+
+nav a {
+    display: inline-block;
+    background-color: #191c45;
+    color: #bae6fd;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 22px;
+    margin: 4px;
+    border-radius: 10px;
+    font-size: 15px;
+    border: 1px solid #3c3a7a;
+    box-shadow: 0 4px 12px rgba(9, 11, 32, 0.4);
+    transition: all 0.25s ease;
+}
+
+/* Hover Effect - Skirk's Cosmic Blade Glow */
+nav a:hover {
+    background: linear-gradient(135deg, #3a2d80, #235789);
+    color: #e0f7ff;
+    border-color: #7ee8fa;
+    box-shadow: 0 0 14px rgba(126, 232, 250, 0.4);
+    transform: translateY(-1px);
+}
+
+/* Main Content - Keeps all pages compact and centered */
+main {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 10px 15px;
+}
+
+section {
+    background-color: #16193d;
+    padding: 20px 25px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    border: 1px solid #363875;
+    box-shadow: 0 6px 22px rgba(8, 10, 28, 0.55);
+}
+
+.underlined-heading {
+    text-decoration: none;
+    border-bottom: 2px solid #9d7bff;
+    padding-bottom: 3px;
+}
+
+section h2 {
+    color: #8ce8ff;
+    margin-top: 0;
+}
+
+/* Image and Text Wrapping Layout */
+.content-section {
+    display: block;
+    overflow: hidden; /* Keeps the section box tall enough to contain the floated image */
+}
+
+.content-section img {
+    float: left;
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid #5955a8;
+    background-color: #101230;
+    margin: 0 20px 10px 0; /* Adds breathing room on the right and bottom of the photo */
+}
+
+.text-content p {
+    line-height: 1.6;
+    margin-top: 0;
+}
+
+.three-lists {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px; /* Space between the lists */
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* NO MORE BOX: Keeps it clean, but keeps the text-wrapping fix */
+.three-lists > details {
+    flex: 1;
+    min-width: 0; /* Keeps the text wrapping working */
+    max-width: 240px;
+    box-sizing: border-box;
+}
+
+/* Summary styling with centered heading and arrow */
+.three-lists summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 8px;
+    user-select: none;
+}
+
+.three-lists summary::-webkit-details-marker {
+    display: none;
+}
+
+.three-lists summary::after {
+    content: "▼";
+    font-size: 0.65rem;
+    transition: transform 0.3s ease;
+}
+
+.three-lists details[open] summary::after {
+    transform: rotate(180deg);
+}
+
+.three-lists .underlined-heading {
+    text-align: center;
+    margin: 0;
+}
+
+/* List container animation and left-alignment */
+.three-lists details ul {
+    width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0;
+    transition: max-height 0.3s ease, opacity 0.3s ease;
+    text-align: left;
+    padding-left: 20px;
+    list-style-position: outside;
+    margin: 0;
+}
+
+.three-lists details[open] ul {
+    max-height: 300px;
+    opacity: 1;
+    margin-top: 12px;
+}
+
+/* Forces long text to wrap down cleanly */
+.three-lists details li {
+    width: 100%;
+    word-break: normal;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    hyphens: auto;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+/* Remove default bullets */
+.books-list,
+.music-list,
+.games-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+/* Abyssal Crystal & Starlight Icons */
+.books-list li::before {
+    content: "✿";
+    color: #7ee8fa; /* Glacial cyan */
+    margin-right: 10px;
+}
+
+.music-list li::before {
+    content: "★";
+    color: #b18cff; /* Cosmic amethyst */
+    margin-right: 10px;
+}
+
+.games-list li::before {
+    content: "✧";
+    color: #82aaff; /* Astral periwinkle */
+    margin-right: 10px;
+}
+
+/* Directory Section */
+.directory-section {
+    background-color: #16193d;
+    padding: 20px 25px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    border: 1px solid #363875;
+    box-shadow: 0 6px 22px rgba(8, 10, 28, 0.55);
+}
+
+.directory-section h2 {
+    color: #8ce8ff;
+    border-bottom: 1px solid #363875;
+    padding-bottom: 8px;
+    margin-top: 0;
+}
+
+/* Biodata Layout */
+.biodata-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.5fr; /* Left, Center, and wider Right column for Spotify */
+    grid-template-rows: repeat(3, auto);  /* Forces 3 items per column */
+    grid-auto-flow: column;               /* Fills top-to-bottom instead of left-to-right */
+    gap: 15px 25px;
+    align-items: start;
+}
+
+.biodata-grid h3 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: #b18cff;
+    margin-top: 0;
+    margin-bottom: 4px;
+}
+
+.biodata-grid p {
+    margin: 0;
+    color: #d8e6ff;
+}
+
+/* Make Spotify span all 3 rows in the right column */
+.biodata-grid .spotify-container {
+    grid-row: 1 / 4;
+    max-width: 100%;
+    margin: 0;
+}
+
+/* Makes the Contact Details box comfortably wider than the other sections */
+.directory-section:has(.contact-grid) {
+    width: 85vw;
+    max-width: 1150px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 15px;
+    padding: 22px 35px;
+    box-sizing: border-box;
+    border-color: rgba(126, 232, 250, 0.35);
+}
+
+.contact-grid {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+    font-weight: 500;
+    color: #e0f2fe;
+}
+
+.education-section {
+    display: flex;
+    align-items: center;
+    gap: 32px; /* Slightly wider gap for the bigger picture */
+    padding: 28px 34px;
+}
+
+.education-section img {
+    width: 240px;  /* Up from ~160px–180px */
+    height: 240px; /* Keep equal width/height for square cards, or use height: auto; */
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid #5955a8;
+    flex-shrink: 0; /* Prevents the image from getting squished by the UPSR table */
+}
+
+/* Kindergarten & School Text */
+.education-info,
+.school-info {
+    flex: 1;
+}
+
+.education-info h2,
+.school-info h2 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 20px;
+    color: #8ce8ff;
+}
+
+/* Examination Results */
+.results {
+    flex: 1;
+}
+
+.results h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 16px;
+    color: #b18cff;
+}
+
+.results table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #3c3a7a;
+    background-color: #121433;
+}
+
+.results th,
+.results td {
+    border: 1px solid #3c3a7a;
+    padding: 8px 12px;
+    text-align: center;
+    font-size: 14px;
+    color: #d8e6ff;
+}
+
+.results th {
+    background: linear-gradient(135deg, #2d2469, #21467a);
+    color: #e6f4ff;
+    border-color: #5955a8;
+    font-weight: 600;
+}
+
+.results tr:nth-child(even) {
+    background-color: #191c45;
+}
+
+/* FAMILY INTRODUCTION */
+.family-intro {
+    text-align: center;
+    padding: 20px;
+}
+
+.family-intro img {
+    width: 340px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid #5955a8;
+    background-color: #101230;
+}
+
+.family-intro h2 {
+    margin-top: 15px;
+    color: #8ce8ff;
+}
+
+.family-intro p {
+    max-width: 700px;
+    margin: 10px auto 20px;
+    line-height: 1.6;
+    color: #b8d4ff;
+}
+
+/* FAMILY TABS BOX */
+.family-tabs {
+    width: 100%;
+    margin: 20px auto;
+    background-color: #16193d;
+    border: 1px solid #363875;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 22px rgba(8, 10, 28, 0.55);
+}
+
+/* TAB TITLES */
+.tab-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #101230;
+    border-bottom: 1px solid #363875;
+    padding: 8px;
+    gap: 6px;
+}
+
+.tab-button {
+    background-color: #191c45;
+    color: #a9b4f5;
+    border: 1px solid #363875;
+    border-radius: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.tab-button:hover {
+    background-color: #272763;
+    color: #e6f4ff;
+    border-color: #7ee8fa;
+}
+
+.tab-button.active {
+    background: linear-gradient(135deg, #3a2d80, #235789);
+    color: #e6f4ff;
+    border-color: #7ee8fa;
+    box-shadow: 0 0 10px rgba(126, 232, 250, 0.3);
+    font-weight: 600;
+}
+
+/* TAB CONTENT */
+.tab-content {
+    padding: 20px 25px;
+    min-height: 180px;
+}
+
+.tab-panel h3 {
+    color: #7B68EE;
+}
+
+.tab-panel p {
+    line-height: 1.6;
+    color: #d8e6ff;
+}
+
+.tab-panel[hidden] {
+    display: none;
+}
+
+/* SECTION 1: Industrial Training (Spacious Card) */
+.training-section {
+    padding: 32px 38px;
+    margin-bottom: 28px;
+    text-align: left;
+}
+
+.training-section h2 {
+    margin-bottom: 20px;
+}
+
+.training-section img {
+    display: block;
+    width: 100%;
+    height: auto; /* Keeps exact 1071x329 ratio */
+    margin: 0 auto 24px auto;
+    border-radius: 12px;
+    border: 1px solid #5955a8;
+    background-color: #101230;
+}
+
+.training-section p {
+    max-width: 760px;
+    margin: 0 auto;
+    line-height: 1.75;
+    text-align: justify;
+}
+
+/* Skills Gained - Standard Bulleted List */
+.skills-gained ul {
+    list-style-type: disc;
+    padding-left: 22px; /* Gives space for the bullets on the left */
+    margin: 0;
+}
+
+.skills-gained li {
+    margin-bottom: 6px;
+    text-align: left;
+    line-height: 1.6;
+}
+
+/* Colors the standard bullet dots glacial cyan */
+.skills-gained li::marker {
+    color: #7ee8fa;
+}
+
+/* Removes any custom icon if it's inheriting from another list */
+.skills-gained li::before {
+    content: none;
+}
+
+/* SECTION 2: Group Project ENT300 (Spacious Side-by-Side Card) */
+.project-section {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    padding: 32px 38px;
+    margin-bottom: 28px;
+}
+
+.project-text {
+    flex: 1;
+}
+
+.project-text h2 {
+    margin-bottom: 14px;
+}
+
+.project-text p {
+    line-height: 1.75;
+    margin-bottom: 0;
+}
+
+.project-section img {
+    width: 220px;
+    height: auto; /* Keeps exact 793x1122 portrait ratio */
+    border-radius: 12px;
+    border: 1px solid #5955a8;
+    background-color: #101230;
+}
+
+/* Marketing Plan List inside Group Project ENT300 */
+.marketing-plan {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(126, 232, 250, 0.25);
+}
+
+.marketing-plan h3 {
+    color: #b18cff;
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.marketing-plan ol {
+    padding-left: 22px;
+    margin: 0;
+}
+
+.marketing-plan li {
+    margin-bottom: 5px;
+    line-height: 1.6;
+}
+
+.marketing-plan li::marker {
+    color: #7ee8fa;
+    font-weight: bold;
+}
+
+/* Gallery Sections */
+.gallery-section {
+    padding: 30px 36px;
+    margin-bottom: 28px;
+}
+
+.gallery-section h2 {
+    margin-bottom: 20px;
+}
+
+/* Sub-groups ("Clumps") inside a Gallery Section */
+.photo-clump {
+    margin-top: 26px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(126, 232, 250, 0.2);
+}
+
+/* Removes the top line on the very first clump right under the H2 */
+.gallery-section .photo-clump:first-of-type {
+    margin-top: 10px;
+    padding-top: 0;
+    border-top: none;
+}
+
+.photo-clump h3 {
+    color: #b18cff;
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 14px;
+    padding-left: 10px;
+    border-left: 3px solid #7ee8fa; /* Glacial cyan accent bar next to subheading */
+}
+
+/* Casual Masonry Layout (Natural Heights & Organic Flow) */
+.gallery-grid {
+    column-count: 3; /* 3 columns on desktop */
+    column-gap: 18px;
+}
+
+.gallery-item {
+    break-inside: avoid; /* Stops a photo and its caption from splitting across columns */
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 18px;
+    background-color: #101230;
+    border: 1px solid #5955a8;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-4px) rotate(0.6deg); /* Subtle playful tilt on hover */
+    border-color: #7ee8fa;
+    box-shadow: 0 6px 18px rgba(126, 232, 250, 0.2);
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    height: auto; /* Keeps every photo's original tall, wide, or square shape! */
+}
+
+.gallery-item p {
+    margin: 0;
+    padding: 10px 14px;
+    font-size: 13.5px;
+    color: #c8d2ff;
+    text-align: center;
+}
+
+/* Adjust columns cleanly on smaller screens */
+@media (max-width: 850px) {
+    .gallery-grid {
+        column-count: 2;
+    }
+}
+
+@media (max-width: 500px) {
+    .gallery-grid {
+        column-count: 1;
+    }
+}
+
+.gallery-item:hover {
+    transform: translateY(-4px);
+    border-color: #7ee8fa;
+    box-shadow: 0 6px 18px rgba(126, 232, 250, 0.2);
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover; /* Keeps every photo uniform in height without stretching */
+}
+
+.gallery-item p {
+    margin: 0;
+    padding: 10px 14px;
+    font-size: 13.5px;
+    color: #c8d2ff;
+    text-align: center;
+}
+
+.gallery-grid video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px; /* Optional: matches your image styling */
+}
+
+/* Smooth scrolling across the whole page */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Floating circle button */
+.back-to-top {
+    position: fixed;
+    bottom: 25px;          /* Distance from the bottom of the screen */
+    right: 25px;           /* Distance from the right edge */
+    width: 42px;
+    height: 42px;
+    background-color: #222; /* Circle color */
+    color: #fff;            /* Arrow color */
+    border-radius: 50%;     /* Makes it a perfect circle */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    z-index: 1000;          /* Keeps it floating above everything else */
+}
+
+/* Subtle lift effect on hover */
+.back-to-top:hover {
+    background-color: #444;
+    transform: translateY(-3px);
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(135deg, #271b54 0%, #192b5e 50%, #183d6b 100%);
+    color: #bae6fd;
+    text-align: center;
+    padding: 12px;
+    border-radius: 14px;
+    border: 1px solid rgba(126, 232, 250, 0.4);
+    margin-top: 20px;
+    font-size: 14px;
+}

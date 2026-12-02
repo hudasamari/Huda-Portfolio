@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background-color:powderblue;">
+
+    <marquee> Diploma in Information Management </marquee>
+    <hr>
+
+    <header class="site-header">
+
+    <div class="student-badge">
+        <span class="badge-class">JSI1105C</span>
+        <span class="badge-id">2024207742</span>
+    </div>
+
+    <div class="header-audio">
+        <p><small> Now Playing: Surasthana Fantasia </small></p>
+        <audio controls>
+            <source src="SurasthanaFantasia.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+    
+    <div id="datetime" class="header-datetime">
+        <p id="date"></p>
+        <p id="clock"></p>
+    </div>
+
+</header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="exp.html">Experience</a>
+        <a href="education.html">Education</a>
+        <a href="family.html">Family</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+
+    <main>
+        <section class="content-section">
+
+            <img src="./homeselfie.jpg" alt="Intro">
+
+            <div class="text-content">
+                <h2>About Me</h2>
+                <p>
+                    My name is <span class="highlight">Nurul Huda Binti Samari</span> and I was born and raised in Pasir Gudang, Johor. I turned 20 on July 29<sup>th</sup> this year, and I am currently in my last semester of Diploma in Information Management. My Diploma experience had and is giving me many experience, knowledge, friends and memories that I will cherish. Being in the last semester is a milestone for me, and I am looking forward to what the future holds for me. More about me is that I love reading, listening to music and playing video games. I am shy and introvert, which is why I prefer to spend my time alone. However, I do love hanging out with my friends! I hope I get flying marks for this semester and get Dean's list. More than that, I hope to keep growing and changing so that I become the best version of myself and make my parents proud.
+                </p>
+
+               <div class="three-lists">
+  
+               <details open>
+               <summary><h3 class="underlined-heading">Books</h3></summary>
+               <ul class="books-list">
+                 <li>Percy Jackson &amp; Olympians</li>
+                 <li>Sorcery of Thorns</li>
+                 <li>The Cruel Prince</li>
+               </ul>
+               </details>
+
+               <details open>
+               <summary><h3 class="underlined-heading">Music</h3></summary>
+               <ul class="music-list">
+               <li>NCT</li>
+               <li>GFriend</li>
+               </ul>
+               </details>
+
+               <details open>
+               <summary><h3 class="underlined-heading">Games</h3></summary>
+               <ul class="games-list">
+               <li>Genshin Impact</li>
+               <li>Honkai: Star Rail</li>
+               <li>Minecraft</li>
+               </ul>
+               </details>
+
+               </div>
+
+            </div>
+
+        </section>
+
+        <section class="directory-section">
+
+           <h2>Biodata</h2>
+
+             <div class="biodata-grid">
+
+              <div>
+                <h3>Full Name</h3>
+                <p>Nurul Huda Binti Samari</p>
+              </div>
+
+              <div>
+                <h3>Birthday</h3>
+                <p>29 July 2006</p>
+              </div>
+
+              <div>
+                <h3>Place of Birth</h3>
+                <p>Pasir Gudang, Johor</p>
+             </div>
+
+             <div>
+                <h3>Religion</h3>
+                <p>Islam</p>
+             </div>
+
+             <div>
+                <h3>Nationality</h3>
+                <p>Malaysian</p>
+             </div>
+
+             <div>
+                <h3>Gender</h3>
+                <p>Female</p>
+             </div>
+
+             <div class="spotify-container">
+                 <h3>Favourite Song at the Moment</h3>
+                 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/0rcVldk5iQefsT17LIgJoE?utm_source=generator&si=61d10ba9efc74d8f" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+             </div>
+
+           </div>
+
+       </section>
+
+
+       <section class="directory-section">
+
+         <h2>Contact Details</h2>
+
+           <div class="contact-grid">
+
+             <p>📞 +60 11 5777 0460</p>
+
+             <p>✉️<a href="mailto:nurulhudasamari@gmail.com"> nurulhudasamari@gmail.com </a></p>
+
+             <p> 🏠 No. 5, Jalan Nenas 8, Taman Kota Masai, Pasir Gudang, Johor.</p>
+
+          </div>
+
+       </section>
+
+    </main>
+
+    <footer>
+        <p>IMD318 | INTRODUCTION TO WEB CONTENT MANAGEMENT AND DESIGN</p>
+    </footer>
+
+<script>
+function showDateTime() {
+    var today = new Date();
+
+    var date = today.toLocaleDateString('en-GB', {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric'
+    });
+
+    var time = today.toLocaleTimeString('en-MY', {
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: true
+    });
+
+    document.getElementById("date").innerHTML = date;
+    document.getElementById("clock").innerHTML = time;
+}
+
+setInterval(showDateTime, 1000);
+showDateTime();
+</script>
+
+<a href="#" class="back-to-top" title="Back to top">↑</a>
+
+</body>
+</html>
