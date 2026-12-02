@@ -9,7 +9,7 @@ body {
 
 @font-face {
     font-family: 'GenshinFont';
-    src: url('./HYWenHei-85W.ttf') format('truetype');
+    src: url('media-font/HYWenHei-85W.ttf') format('truetype');
 }
 
 h2 {
